@@ -1,8 +1,3 @@
 hii
-<<<<<<< HEAD
-conflig p5
-
-=======
-new file
->>>>>>> 134ebfe (p5)
-file document
+hlo git  
+java world
